@@ -1,0 +1,2294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zephyr Accounting Limited - Premium Accounting Excellence</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&family=Cormorant+Garamond:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --gold: #d4af37;
+            --gold-light: #f4e5c3;
+            --gold-dark: #b8941f;
+            --black: #000000;
+            --black-light: #1a1a1a;
+            --black-lighter: #2d2d2d;
+            --text-dark: #ffffff;
+            --text-gray: #b8b8b8;
+            --luxury-gradient: linear-gradient(135deg, #000000 0%, #1a1a1a 50%, #2d2d2d 100%);
+            --gold-gradient: linear-gradient(135deg, #d4af37 0%, #f4e5c3 50%, #d4af37 100%);
+            --black-gold-gradient: linear-gradient(135deg, #000000 0%, #1a1a1a 50%, #d4af37 100%);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #e5e5e5;
+            overflow-x: hidden;
+            background: #000000;
+        }
+
+        /* Top Bar - Premium Gold */
+        .top-bar {
+            background: var(--gold-gradient);
+            color: var(--black);
+            padding: 1rem 2rem;
+            border-bottom: 3px solid var(--gold-dark);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .top-bar::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            animation: shimmer 3s infinite;
+        }
+
+        @keyframes shimmer {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+
+        .top-bar-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .top-bar-text {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-weight: 600;
+        }
+
+        .top-bar-text i {
+            color: var(--black);
+            font-size: 1.1rem;
+        }
+
+        .top-bar-contact {
+            display: flex;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        .top-bar-contact a {
+            color: var(--black);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.3s ease;
+            font-weight: 600;
+        }
+
+        .top-bar-contact a i {
+            color: var(--black);
+        }
+
+        .top-bar-contact a:hover {
+            color: var(--black-light);
+            transform: translateY(-2px);
+        }
+
+        /* Navbar - Luxury */
+        .navbar {
+            position: sticky;
+            top: 0;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.98);
+            backdrop-filter: blur(20px);
+            z-index: 1000;
+            box-shadow: 0 4px 30px rgba(212, 175, 55, 0.3);
+            border-bottom: 2px solid var(--gold);
+        }
+
+        .nav-container {
+            max-width: 1500px;
+            margin: 0 auto;
+            padding: 1rem 3rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 3rem;
+        }
+
+        .logo {
+            font-size: 1.75rem;
+            font-weight: 900;
+            font-family: 'Playfair Display', serif;
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: -0.5px;
+            position: relative;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        .logo::after {
+            content: '';
+            position: absolute;
+            bottom: -3px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: var(--gold-gradient);
+            border-radius: 2px;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            align-items: center;
+            flex: 1;
+            justify-content: center;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: #ffffff;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 0.25rem;
+            position: relative;
+            white-space: nowrap;
+        }
+
+        .nav-menu a::before {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%) scaleX(0);
+            width: 100%;
+            height: 2px;
+            background: var(--gold-gradient);
+            transition: transform 0.3s ease;
+        }
+
+        .nav-menu a:hover::before {
+            transform: translateX(-50%) scaleX(1);
+        }
+
+        .nav-menu a:hover {
+            color: var(--gold);
+        }
+
+        .dropdown {
+            position: relative;
+        }
+
+        .dropdown-menu {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background: var(--black-light);
+            min-width: 240px;
+            box-shadow: 0 20px 60px rgba(212, 175, 55, 0.3);
+            border-radius: 15px;
+            padding: 0.75rem 0;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+            margin-top: 1rem;
+            border: 2px solid var(--gold);
+        }
+
+        .dropdown:hover .dropdown-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .dropdown-menu a {
+            padding: 0.85rem 1.5rem;
+            display: block;
+            font-weight: 500;
+            border-left: 3px solid transparent;
+            color: #ffffff;
+        }
+
+        .dropdown-menu a::before {
+            display: none;
+        }
+
+        .dropdown-menu a:hover {
+            background: linear-gradient(90deg, rgba(212, 175, 55, 0.2) 0%, transparent 100%);
+            border-left-color: var(--gold);
+            color: var(--gold);
+        }
+
+        .cta-btn {
+            background: var(--gold-gradient);
+            color: var(--black) !important;
+            padding: 0.75rem 1.75rem;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            box-shadow: 0 8px 25px rgba(212, 175, 55, 0.5);
+            position: relative;
+            overflow: hidden;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        .cta-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .cta-btn:hover::before {
+            left: 100%;
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 35px rgba(212, 175, 55, 0.7);
+        }
+
+        /* Hero Section - Royal */
+        .hero {
+            min-height: 100vh;
+            background: #000000 url('fish.jpg') center center / cover no-repeat;
+            position: relative;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: 
+                radial-gradient(circle at 20% 50%, rgba(212, 175, 55, 0.25) 0%, transparent 50%),
+                radial-gradient(circle at 80% 50%, rgba(212, 175, 55, 0.20) 0%, transparent 50%),
+                linear-gradient(135deg, rgba(0, 0, 0, 0.70) 0%, rgba(0, 0, 0, 0.50) 50%, rgba(26, 26, 26, 0.65) 100%);
+            z-index: 1;
+        }
+
+        .hero::after {
+            content: none;
+        }
+
+        @keyframes patternMove {
+            from { background-position: 0 0; }
+            to { background-position: 100px 100px; }
+        }
+
+        .hero-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 6rem 2rem;
+            position: relative;
+            z-index: 2;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(212, 175, 55, 0.2);
+            border: 2px solid var(--gold);
+            color: var(--gold-light);
+            padding: 0.75rem 2rem;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 2rem;
+            backdrop-filter: blur(10px);
+            animation: fadeInDown 0.8s ease;
+        }
+
+        .hero-content h1 {
+            font-size: 5rem;
+            font-weight: 900;
+            font-family: 'Playfair Display', serif;
+            color: white;
+            line-height: 1.15;
+            margin-bottom: 2rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            animation: fadeInUp 1s ease;
+        }
+
+        .hero-content h1 .highlight {
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            position: relative;
+            display: inline-block;
+        }
+
+        .hero-content p {
+            font-size: 1.35rem;
+            color: rgba(255, 255, 255, 0.95);
+            margin-bottom: 3rem;
+            line-height: 1.9;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            animation: fadeInUp 1s ease 0.2s;
+            animation-fill-mode: backwards;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            animation: fadeInUp 1s ease 0.4s;
+            animation-fill-mode: backwards;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .btn-primary, .btn-secondary {
+            padding: 1.4rem 3rem;
+            border-radius: 50px;
+            font-weight: 800;
+            text-decoration: none;
+            transition: all 0.4s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-size: 1.1rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary {
+            background: var(--gold-gradient);
+            color: var(--black);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.5);
+        }
+
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0);
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.4) 0%, transparent 70%);
+            transition: transform 0.5s ease;
+        }
+
+        .btn-primary:hover::before {
+            transform: translate(-50%, -50%) scale(2);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 50px rgba(212, 175, 55, 0.6);
+        }
+
+        .btn-secondary {
+            background: rgba(212, 175, 55, 0.1);
+            color: var(--gold);
+            border: 2px solid var(--gold);
+            backdrop-filter: blur(10px);
+        }
+
+        .btn-secondary:hover {
+            background: var(--gold-gradient);
+            color: var(--black);
+            transform: translateY(-5px);
+        }
+
+
+        /* Packages Highlight - Luxury Gold */
+        .packages-highlight {
+            padding: 6rem 2rem;
+            background: url('https://img.freepik.com/free-photo/business-concept-with-team-close-up_23-2149151159.jpg') center/cover fixed;
+            position: relative;
+        }
+
+        .packages-highlight::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(0, 0, 0, 0.85) 0%, rgba(26, 26, 26, 0.90) 50%, rgba(212, 175, 55, 0.15) 100%);
+        }
+
+        .packages-highlight::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: url('data:image/svg+xml,<svg width="80" height="80" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="diamond" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M40 0 L80 40 L40 80 L0 40 Z" fill="none" stroke="rgba(212,175,55,0.2)" stroke-width="1.5"/></pattern></defs><rect width="100%" height="100%" fill="url(%23diamond)"/></svg>');
+        }
+
+        .packages-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .packages-container h2 {
+            font-size: 4rem;
+            font-family: 'Playfair Display', serif;
+            text-align: center;
+            margin-bottom: 1rem;
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: none;
+        }
+
+        .packages-subtitle {
+            text-align: center;
+            color: #ffffff;
+            font-size: 1.3rem;
+            margin-bottom: 4rem;
+            font-weight: 600;
+        }
+
+        .packages-list {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2.5rem;
+            margin: 3rem 0;
+        }
+
+        .package-item {
+            background: linear-gradient(135deg, rgba(26, 26, 26, 0.95) 0%, rgba(0, 0, 0, 0.95) 100%);
+            backdrop-filter: blur(20px);
+            padding: 2.5rem;
+            border-radius: 25px;
+            border: 2px solid rgba(212, 175, 55, 0.4);
+            transition: all 0.5s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .package-item::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.15) 0%, transparent 70%);
+            transform: scale(0);
+            transition: transform 0.5s ease;
+        }
+
+        .package-item:hover::before {
+            transform: scale(1);
+        }
+
+        .package-item:hover {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.2) 0%, rgba(26, 26, 26, 0.95) 100%);
+            transform: translateY(-15px);
+            box-shadow: 0 25px 60px rgba(212, 175, 55, 0.4);
+            border-color: var(--gold);
+        }
+
+        .package-item i {
+            font-size: 3rem;
+            color: var(--gold);
+            margin-bottom: 1.5rem;
+            display: block;
+            filter: drop-shadow(0 5px 15px rgba(212, 175, 55, 0.5));
+        }
+
+        .package-item span {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #ffffff;
+            position: relative;
+            z-index: 1;
+        }
+
+        .btn-light {
+            background: var(--gold-gradient);
+            color: var(--black);
+            padding: 1.4rem 3.5rem;
+            border-radius: 50px;
+            font-weight: 900;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin: 3rem auto 0;
+            font-size: 1.15rem;
+            transition: all 0.4s ease;
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.5);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-light::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .btn-light span {
+            position: relative;
+            z-index: 1;
+        }
+
+        .btn-light:hover::before {
+            left: 100%;
+        }
+
+        .btn-light:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 50px rgba(212, 175, 55, 0.6);
+        }
+
+        .packages-cta {
+            text-align: center;
+        }
+
+        /* Who We Help - Premium Cards */
+        .who-we-help {
+            padding: 7rem 2rem;
+            background: var(--black);
+            position: relative;
+        }
+
+        .who-we-help::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 300px;
+            background: linear-gradient(to bottom, rgba(212, 175, 55, 0.1), transparent);
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto 5rem;
+            position: relative;
+        }
+
+        .section-header::before {
+            content: '★';
+            position: absolute;
+            top: -40px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 2rem;
+            color: var(--gold);
+        }
+
+        .section-header h2 {
+            font-size: 4rem;
+            font-family: 'Playfair Display', serif;
+            color: #ffffff;
+            margin-bottom: 1.5rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-header h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 120px;
+            height: 4px;
+            background: var(--gold-gradient);
+            border-radius: 2px;
+        }
+
+        .section-header p {
+            font-size: 1.3rem;
+            color: #b8b8b8;
+            line-height: 1.8;
+        }
+
+        .pricing-cards {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem;
+        }
+
+        .pricing-card {
+            background: var(--black-light);
+            border-radius: 30px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(212, 175, 55, 0.2);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 2px solid rgba(212, 175, 55, 0.3);
+            position: relative;
+        }
+
+        .pricing-card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 30px;
+            padding: 2px;
+            background: var(--gold-gradient);
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+
+        .pricing-card:hover::before {
+            opacity: 1;
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-20px) scale(1.02);
+            box-shadow: 0 30px 80px rgba(212, 175, 55, 0.4);
+        }
+
+        .pricing-card-image {
+            width: 100%;
+            height: 280px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .pricing-card-image::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to bottom, transparent 0%, rgba(0,0,0,0.5) 100%);
+        }
+
+        .pricing-card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.7s ease;
+        }
+
+        .pricing-card:hover .pricing-card-image img {
+            transform: scale(1.15);
+        }
+
+        .pricing-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: var(--gold-gradient);
+            color: var(--black);
+            padding: 0.6rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 900;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            z-index: 2;
+            box-shadow: 0 8px 25px rgba(212, 175, 55, 0.6);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .pricing-card-content {
+            padding: 3rem;
+        }
+
+        .pricing-card h3 {
+            font-size: 2.25rem;
+            color: #ffffff;
+            margin-bottom: 1.5rem;
+            font-weight: 900;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .pricing-card .price {
+            font-size: 3.5rem;
+            font-weight: 900;
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1rem;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .pricing-card .price span {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: #b8b8b8;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .pricing-card p {
+            color: #b8b8b8;
+            margin-bottom: 2.5rem;
+            line-height: 1.9;
+            font-size: 1.1rem;
+        }
+
+        .pricing-card .btn-quote {
+            display: block;
+            text-align: center;
+            background: var(--gold-gradient);
+            color: var(--black);
+            padding: 1.3rem;
+            border-radius: 15px;
+            text-decoration: none;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            transition: all 0.4s ease;
+            font-size: 1.1rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .pricing-card .btn-quote::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .pricing-card .btn-quote:hover::before {
+            left: 100%;
+        }
+
+        .pricing-card .btn-quote:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.5);
+        }
+
+        .pricing-card .btn-details {
+            display: block;
+            text-align: center;
+            color: var(--gold);
+            text-decoration: none;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            font-size: 1.05rem;
+        }
+
+        .pricing-card .btn-details:hover {
+            color: var(--gold-light);
+        }
+
+        /* Services Section - Royal */
+        .services {
+            padding: 7rem 2rem;
+            background: url('https://img.freepik.com/free-photo/modern-office-space-with-desks_23-2149310125.jpg') center/cover fixed;
+            position: relative;
+        }
+
+        .services::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(0, 0, 0, 0.97) 0%, rgba(26, 26, 26, 0.95) 100%);
+        }
+
+        .services::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: url('data:image/svg+xml,<svg width="60" height="60" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="hex" width="60" height="60" patternUnits="userSpaceOnUse"><polygon points="30,5 50,17.5 50,42.5 30,55 10,42.5 10,17.5" fill="none" stroke="rgba(212,175,55,0.1)" stroke-width="1"/></pattern></defs><rect width="100%" height="100%" fill="url(%23hex)"/></svg>');
+        }
+
+        .services .section-header h2,
+        .services .section-header p {
+            color: white;
+        }
+
+        .services-intro {
+            max-width: 1000px;
+            margin: 0 auto 5rem;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .services-intro p {
+            font-size: 1.25rem;
+            color: rgba(255, 255, 255, 0.9);
+            line-height: 2;
+        }
+
+        .services-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .services-visual-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem;
+        }
+
+        .service-visual-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border-radius: 30px;
+            overflow: hidden;
+            transition: all 0.5s ease;
+            border: 2px solid rgba(212, 175, 55, 0.2);
+            position: relative;
+        }
+
+        .service-visual-card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at top right, rgba(212, 175, 55, 0.1) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+
+        .service-visual-card:hover::before {
+            opacity: 1;
+        }
+
+        .service-visual-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 25px 70px rgba(212, 175, 55, 0.3);
+            border-color: var(--gold);
+        }
+
+        .service-visual-card-image {
+            width: 100%;
+            height: 220px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .service-visual-card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.7s ease;
+            filter: brightness(0.9);
+        }
+
+        .service-visual-card:hover .service-visual-card-image img {
+            transform: scale(1.2) rotate(2deg);
+            filter: brightness(1.1);
+        }
+
+        .service-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.95) 100%);
+            display: flex;
+            align-items: flex-end;
+            padding: 2rem;
+        }
+
+        .service-overlay h3 {
+            color: white;
+            font-size: 1.75rem;
+            font-family: 'Playfair Display', serif;
+            font-weight: 800;
+        }
+
+        .service-visual-card-content {
+            padding: 2.5rem;
+        }
+
+        .service-list {
+            list-style: none;
+        }
+
+        .service-list li {
+            padding: 1rem 0;
+            color: rgba(255, 255, 255, 0.9);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .service-list li:last-child {
+            border-bottom: none;
+        }
+
+        .service-list li:hover {
+            padding-left: 10px;
+            color: var(--gold-light);
+        }
+
+        .service-list li i {
+            color: var(--gold);
+            font-size: 1.2rem;
+        }
+
+        /* Package Details - Luxury */
+        .package-details {
+            padding: 7rem 2rem;
+            background: var(--black);
+        }
+
+        .packages-grid {
+            max-width: 1400px;
+            margin: 5rem auto 0;
+            display: grid;
+            gap: 4rem;
+        }
+
+        .package-detail-card {
+            background: var(--black-light);
+            border-radius: 35px;
+            overflow: hidden;
+            box-shadow: 0 20px 70px rgba(212, 175, 55, 0.2);
+            transition: all 0.5s ease;
+            display: grid;
+            grid-template-columns: 450px 1fr;
+            border: 2px solid rgba(212, 175, 55, 0.3);
+            position: relative;
+        }
+
+        .package-detail-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: var(--gold-gradient);
+            transform: scaleX(0);
+            transition: transform 0.5s ease;
+        }
+
+        .package-detail-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .package-detail-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 90px rgba(212, 175, 55, 0.3);
+            border-color: var(--gold);
+        }
+
+        .package-detail-image {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .package-detail-image::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.3) 0%, rgba(0, 0, 0, 0.3) 100%);
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+
+        .package-detail-card:hover .package-detail-image::after {
+            opacity: 1;
+        }
+
+        .package-detail-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.7s ease;
+        }
+
+        .package-detail-card:hover .package-detail-image img {
+            transform: scale(1.15);
+        }
+
+        .package-detail-content {
+            padding: 4rem;
+        }
+
+        .package-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+
+        .package-header h3 {
+            font-size: 2.75rem;
+            color: #ffffff;
+            font-weight: 900;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .package-price {
+            font-size: 3rem;
+            font-weight: 900;
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .package-description {
+            color: #b8b8b8;
+            font-size: 1.2rem;
+            margin-bottom: 2.5rem;
+            line-height: 1.9;
+        }
+
+        .package-features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.25rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .feature {
+            display: flex;
+            align-items: start;
+            gap: 1rem;
+            padding: 1rem;
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.05) 0%, transparent 100%);
+            border-radius: 12px;
+            transition: all 0.3s ease;
+        }
+
+        .feature:hover {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.15) 0%, transparent 100%);
+            transform: translateX(10px);
+        }
+
+        .feature i {
+            color: var(--gold);
+            font-size: 1.5rem;
+            flex-shrink: 0;
+            margin-top: 0.25rem;
+        }
+
+        .feature span {
+            color: #e5e5e5;
+            line-height: 1.7;
+            font-weight: 500;
+            font-size: 1.05rem;
+        }
+
+        /* Why Choose Us - Elegant */
+        .why-choose {
+            padding: 7rem 2rem;
+            background: url('https://img.freepik.com/free-photo/colleagues-giving-fist-bump_53876-64857.jpg') center/cover fixed;
+            position: relative;
+        }
+
+        .why-choose::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(0, 0, 0, 0.96) 0%, rgba(26, 26, 26, 0.96) 100%);
+        }
+
+        .why-choose::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 20% 50%, rgba(212, 175, 55, 0.15) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 50%, rgba(212, 175, 55, 0.1) 0%, transparent 50%);
+        }
+
+        .why-choose .section-header h2,
+        .why-choose .section-header p {
+            color: white;
+        }
+
+        .why-choose-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .reasons-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem;
+        }
+
+        .reason-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(30px);
+            padding: 3.5rem 2.5rem;
+            border-radius: 30px;
+            border: 2px solid rgba(212, 175, 55, 0.2);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .reason-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.1) 0%, transparent 100%);
+            transform: translateY(100%);
+            transition: transform 0.5s ease;
+        }
+
+        .reason-card:hover::before {
+            transform: translateY(0);
+        }
+
+        .reason-card:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-20px);
+            box-shadow: 0 30px 70px rgba(0, 0, 0, 0.5);
+            border-color: var(--gold);
+        }
+
+        .reason-icon {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.2) 0%, rgba(212, 175, 55, 0.05) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 2rem;
+            font-size: 2.75rem;
+            border: 3px solid rgba(212, 175, 55, 0.4);
+            transition: all 0.5s ease;
+            position: relative;
+            z-index: 1;
+        }
+
+        .reason-icon i {
+            color: var(--gold);
+            filter: drop-shadow(0 5px 15px rgba(212, 175, 55, 0.5));
+        }
+
+        .reason-card:hover .reason-icon {
+            transform: scale(1.1) rotate(360deg);
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.3) 0%, rgba(212, 175, 55, 0.1) 100%);
+            border-color: var(--gold);
+        }
+
+        .reason-card h3 {
+            font-size: 1.75rem;
+            margin-bottom: 1.5rem;
+            color: white;
+            font-weight: 800;
+            position: relative;
+            z-index: 1;
+        }
+
+        .reason-card p {
+            color: rgba(255, 255, 255, 0.9);
+            line-height: 2;
+            font-size: 1.1rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Switching Section - Premium */
+        .switching-section {
+            padding: 7rem 2rem;
+            background: var(--black);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .switching-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 800px;
+            height: 800px;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.15) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .switching-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .switching-content h2 {
+            font-size: 4rem;
+            font-family: 'Playfair Display', serif;
+            color: #ffffff;
+            margin-bottom: 2rem;
+            line-height: 1.2;
+        }
+
+        .switching-content p {
+            font-size: 1.25rem;
+            color: #b8b8b8;
+            line-height: 2;
+            margin-bottom: 1.5rem;
+        }
+
+        .switching-image {
+            position: relative;
+            border-radius: 35px;
+            overflow: hidden;
+            box-shadow: 0 40px 100px rgba(0, 0, 0, 0.2);
+            transform: perspective(1000px) rotateY(5deg);
+            transition: all 0.7s ease;
+        }
+
+        .switching-image::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.2) 0%, transparent 100%);
+            z-index: 1;
+        }
+
+        .switching-image:hover {
+            transform: perspective(1000px) rotateY(0deg) scale(1.02);
+            box-shadow: 0 50px 120px rgba(0, 0, 0, 0.25);
+        }
+
+        .switching-image img {
+            width: 100%;
+            height: 550px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.7s ease;
+        }
+
+        .switching-image:hover img {
+            transform: scale(1.1);
+        }
+
+        .offer-badge {
+            display: inline-block;
+            background: var(--gold-gradient);
+            color: var(--black);
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            font-weight: 900;
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.5);
+            position: relative;
+            overflow: hidden;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .offer-badge::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+            animation: badgeShine 3s infinite;
+        }
+
+        @keyframes badgeShine {
+            0% { transform: translateX(-100%) rotate(45deg); }
+            100% { transform: translateX(100%) rotate(45deg); }
+        }
+
+        /* Testimonials - Elegant */
+        .testimonials {
+            padding: 7rem 2rem;
+            background: url('https://img.freepik.com/free-photo/business-people-shaking-hands-together_53876-30568.jpg') center/cover fixed;
+            position: relative;
+        }
+
+        .testimonials::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.97);
+        }
+
+        .testimonials .section-header,
+        .testimonials-grid {
+            position: relative;
+            z-index: 1;
+        }
+
+        .testimonials-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 3rem;
+        }
+
+        .testimonial-card {
+            background: var(--black-light);
+            padding: 3.5rem;
+            border-radius: 30px;
+            box-shadow: 0 20px 60px rgba(212, 175, 55, 0.2);
+            transition: all 0.5s ease;
+            border: 2px solid rgba(212, 175, 55, 0.3);
+            position: relative;
+        }
+
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: -30px;
+            left: 30px;
+            font-size: 10rem;
+            font-family: 'Playfair Display', serif;
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            opacity: 0.15;
+            line-height: 1;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 30px 80px rgba(212, 175, 55, 0.3);
+            border-color: var(--gold);
+        }
+
+        .testimonial-header {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .testimonial-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: var(--gold-gradient);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--black);
+            font-weight: 900;
+            font-size: 2rem;
+            flex-shrink: 0;
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4);
+            border: 3px solid var(--gold);
+        }
+
+        .testimonial-author h4 {
+            font-size: 1.5rem;
+            color: #ffffff;
+            margin-bottom: 0.5rem;
+            font-weight: 800;
+        }
+
+        .testimonial-time {
+            color: #b8b8b8;
+            font-size: 1rem;
+        }
+
+        .testimonial-rating {
+            color: var(--gold);
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            filter: drop-shadow(0 2px 5px rgba(212, 175, 55, 0.3));
+        }
+
+        .testimonial-title {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: #ffffff;
+            margin-bottom: 1.5rem;
+        }
+
+        .testimonial-text {
+            color: #b8b8b8;
+            line-height: 2;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .read-more {
+            color: var(--gold);
+            font-weight: 700;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .read-more:hover {
+            color: var(--gold-light);
+        }
+
+        /* Footer - Luxury */
+        .footer {
+            background: linear-gradient(135deg, var(--black) 0%, var(--black-light) 100%);
+            color: white;
+            padding: 5rem 2rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: var(--gold-gradient);
+        }
+
+        .footer::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 300px;
+            background: radial-gradient(circle at 50% 100%, rgba(212, 175, 55, 0.05) 0%, transparent 70%);
+        }
+
+        .footer-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 4rem;
+            margin-bottom: 4rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-about h3 {
+            font-size: 2.75rem;
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 2rem;
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .footer-about p {
+            color: rgba(255, 255, 255, 0.85);
+            line-height: 2;
+            margin-bottom: 1rem;
+            font-size: 1.05rem;
+        }
+
+        .footer-section h4 {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            font-weight: 800;
+            color: var(--gold-light);
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 2.5;
+            text-decoration: none;
+            display: block;
+            transition: all 0.3s ease;
+            font-size: 1.05rem;
+        }
+
+        .footer-section a:hover {
+            color: var(--gold);
+            padding-left: 10px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1.25rem;
+            margin-top: 2.5rem;
+        }
+
+        .social-links a {
+            width: 55px;
+            height: 55px;
+            background: rgba(212, 175, 55, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.4s ease;
+            padding: 0;
+            border: 2px solid rgba(212, 175, 55, 0.4);
+            text-decoration: none;
+        }
+
+        .social-links a i {
+            color: var(--gold);
+            font-size: 1.2rem;
+            transition: all 0.4s ease;
+        }
+
+        .social-links a:hover {
+            background: var(--gold-gradient);
+            transform: translateY(-8px) rotate(360deg);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.5);
+            border-color: var(--gold);
+        }
+
+        .social-links a:hover i {
+            color: var(--black);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 3rem;
+            border-top: 2px solid rgba(212, 175, 55, 0.2);
+            color: rgba(255, 255, 255, 0.7);
+            position: relative;
+            z-index: 1;
+            font-size: 1.05rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 1200px) {
+            .hero-content h1 { font-size: 4rem; }
+            .section-header h2 { font-size: 3rem; }
+            .pricing-cards,
+            .services-visual-grid,
+            .reasons-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .packages-list {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .package-detail-card {
+                grid-template-columns: 1fr;
+            }
+            .switching-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 2.5rem; }
+            .section-header h2 { font-size: 2.25rem; }
+            .pricing-cards,
+            .services-visual-grid,
+            .reasons-grid,
+            .testimonials-grid,
+            .packages-list {
+                grid-template-columns: 1fr;
+            }
+            .footer-container {
+                grid-template-columns: 1fr;
+            }
+            .top-bar-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            .top-bar-contact {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+            .nav-menu {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="top-bar-container">
+            <div class="top-bar-text">
+                <i class="fas fa-handshake"></i>
+                <span>We believe in more than just numbers; we believe in partnerships.</span>
+            </div>
+            <div class="top-bar-contact">
+                <a href="tel:+442034884384">
+                    <i class="fas fa-phone"></i>
+                    +44 (0)203 488 4384
+                </a>
+                <a href="https://maps.google.com/?q=1st+Floor,+96+Farringdon+Road,+London.+EC1R+3EA" target="_blank">
+                    <i class="fas fa-map-marker-alt"></i>
+                    1st Floor, 96 Farringdon Road, London. EC1R 3EA
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Zephyr Accounting</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li class="dropdown">
+                    <a href="#services">
+                        Our Services <i class="fas fa-chevron-down" style="font-size: 0.7rem;"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="#services">Accounting Services</a>
+                        <a href="#services">Tax Services</a>
+                        <a href="#services">Bookkeeping</a>
+                        <a href="#services">Payroll Services</a>
+                        <a href="#services">Business Advisory</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#training">
+                        Training We Provide <i class="fas fa-chevron-down" style="font-size: 0.7rem;"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="#training">Accounting Software</a>
+                        <a href="#training">Tax Planning</a>
+                        <a href="#training">Financial Management</a>
+                        <a href="#training">Compliance Training</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#resources">
+                        Resources <i class="fas fa-chevron-down" style="font-size: 0.7rem;"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="#resources">Blog</a>
+                        <a href="#resources">Guides</a>
+                        <a href="#resources">Templates</a>
+                        <a href="#resources">Calculators</a>
+                    </div>
+                </li>
+                <li><a href="#careers">Careers</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+                <li><a href="#contact" class="cta-btn">Get in Touch</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">★ Premium Accounting Excellence ★</div>
+                <h1>Focus on what you do best—<span class="highlight">growing your business.</span></h1>
+                <p>Let Zephyr Accounting handle your accounts and taxes with precision and care. As trusted accountants for small and medium-sized businesses, we provide personalized services nationwide with a dedicated accountant by your side.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn-primary">
+                        <span>Contact Us</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#services" class="btn-secondary">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Highlight -->
+    <section class="packages-highlight">
+        <div class="packages-container">
+            <h2>In Our Packages</h2>
+            <p class="packages-subtitle">Premium Services Tailored for Your Success</p>
+            <div class="packages-list">
+                <div class="package-item">
+                    <i class="fas fa-user-tie"></i>
+                    <span>Your own dedicated accountant</span>
+                </div>
+                <div class="package-item">
+                    <i class="fas fa-headset"></i>
+                    <span>Unlimited support via phone or email (24 hours guaranteed response)</span>
+                </div>
+                <div class="package-item">
+                    <i class="fas fa-file-invoice"></i>
+                    <span>Completion of your accounts and tax returns</span>
+                </div>
+                <div class="package-item">
+                    <i class="fas fa-gift"></i>
+                    <span>Free bookkeeping software for 1 year</span>
+                </div>
+                <div class="package-item">
+                    <i class="fas fa-pound-sign"></i>
+                    <span>Transparent, fixed monthly fee</span>
+                </div>
+                <div class="package-item">
+                    <i class="fas fa-crown"></i>
+                    <span>And much more premium benefits...</span>
+                </div>
+            </div>
+            <div class="packages-cta">
+                <a href="#packages" class="btn-light">
+                    <span>Much More</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Who We Help -->
+    <section class="who-we-help" id="pricing">
+        <div class="section-header">
+            <h2>Who do we help?</h2>
+            <p>Our low monthly payments allow you to spread the cost over a whole year</p>
+        </div>
+        <div class="pricing-cards">
+            <div class="pricing-card">
+                <div class="pricing-card-image">
+                    <div class="pricing-badge">Popular</div>
+                    <img src="https://img.freepik.com/free-photo/young-entrepreneur-working-from-home_23-2149167775.jpg" alt="Sole Traders">
+                </div>
+                <div class="pricing-card-content">
+                    <h3>Sole Traders</h3>
+                    <div class="price">£24.50 <span>per month</span></div>
+                    <p>Simplicity and complete accounting support for an unbeatable price</p>
+                    <a href="#contact" class="btn-quote">Get Instant Quote</a>
+                    <a href="#packages" class="btn-details">View More Details <i class="fas fa-chevron-right"></i></a>
+                </div>
+            </div>
+            <div class="pricing-card">
+                <div class="pricing-card-image">
+                    <div class="pricing-badge">Recommended</div>
+                    <img src="https://img.freepik.com/free-photo/business-team-meeting-office_23-2148898808.jpg" alt="Limited Companies">
+                </div>
+                <div class="pricing-card-content">
+                    <h3>Limited Companies</h3>
+                    <div class="price">£44.50 <span>per month</span></div>
+                    <p>Expert accountancy assistance for your growing businesses</p>
+                    <a href="#contact" class="btn-quote">Get Instant Quote</a>
+                    <a href="#packages" class="btn-details">View More Details <i class="fas fa-chevron-right"></i></a>
+                </div>
+            </div>
+            <div class="pricing-card">
+                <div class="pricing-card-image">
+                    <div class="pricing-badge">Best Value</div>
+                    <img src="https://img.freepik.com/free-photo/business-partners-handshake_53876-30568.jpg" alt="Partnerships">
+                </div>
+                <div class="pricing-card-content">
+                    <h3>Partnerships</h3>
+                    <div class="price">£24.50 <span>per month</span></div>
+                    <p>A friendly and comprehensive accountancy service for you and your partners</p>
+                    <a href="#contact" class="btn-quote">Get Instant Quote</a>
+                    <a href="#packages" class="btn-details">View More Details <i class="fas fa-chevron-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="section-header">
+            <h2>Zephyr Services</h2>
+        </div>
+        <div class="services-intro">
+            <p>We are thrilled to offer a comprehensive range of accounting and tax services crafted to ignite your startup's launch and supercharge your established business. Whether you are embarking on an exciting new venture or aiming to fine-tune your current operations, our passionate team is here to help you excel and achieve your goals with enthusiasm and expertise.</p>
+        </div>
+        <div class="services-container">
+            <div class="services-visual-grid">
+                <div class="service-visual-card">
+                    <div class="service-visual-card-image">
+                        <img src="https://img.freepik.com/free-photo/accountant-calculating-profit-with-financial-analysis-graphs_23-2148776549.jpg" alt="Accounting Services">
+                        <div class="service-overlay">
+                            <h3>Accounting</h3>
+                        </div>
+                    </div>
+                    <div class="service-visual-card-content">
+                        <ul class="service-list">
+                            <li><i class="fas fa-check-circle"></i> Statutory Accounts</li>
+                            <li><i class="fas fa-check-circle"></i> Management Accounts</li>
+                            <li><i class="fas fa-check-circle"></i> Bookkeeping</li>
+                            <li><i class="fas fa-check-circle"></i> Migration or Implementation</li>
+                            <li><i class="fas fa-check-circle"></i> Business Plan</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="service-visual-card">
+                    <div class="service-visual-card-image">
+                        <img src="https://img.freepik.com/free-photo/tax-credits-claim-return-deduction-refund-concept_53876-123958.jpg" alt="Tax Services">
+                        <div class="service-overlay">
+                            <h3>Tax</h3>
+                        </div>
+                    </div>
+                    <div class="service-visual-card-content">
+                        <ul class="service-list">
+                            <li><i class="fas fa-check-circle"></i> Corporation Tax</li>
+                            <li><i class="fas fa-check-circle"></i> Self-Assessment</li>
+                            <li><i class="fas fa-check-circle"></i> Value Added Tax (VAT)</li>
+                            <li><i class="fas fa-check-circle"></i> Construction Industry Scheme (CIS)</li>
+                            <li><i class="fas fa-check-circle"></i> Payroll Services</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="service-visual-card">
+                    <div class="service-visual-card-image">
+                        <img src="https://img.freepik.com/free-photo/business-people-analyzing-statistics-financial-concept_53876-14866.jpg" alt="Other Services">
+                        <div class="service-overlay">
+                            <h3>Others</h3>
+                        </div>
+                    </div>
+                    <div class="service-visual-card-content">
+                        <ul class="service-list">
+                            <li><i class="fas fa-check-circle"></i> Capital Gains Tax</li>
+                            <li><i class="fas fa-check-circle"></i> Tax Investigation Service</li>
+                            <li><i class="fas fa-check-circle"></i> Tax Advisory</li>
+                            <li><i class="fas fa-check-circle"></i> Company Formation</li>
+                            <li><i class="fas fa-check-circle"></i> Registered Office Address</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Package Details -->
+    <section class="package-details" id="packages">
+        <div class="section-header">
+            <h2>Our Comprehensive Packages</h2>
+            <p>Choose the perfect plan tailored to your business needs</p>
+        </div>
+        <div class="packages-grid">
+            <!-- Self-Employed -->
+            <div class="package-detail-card">
+                <div class="package-detail-image">
+                    <img src="https://img.freepik.com/free-photo/freelancer-working-from-coffee-shop_23-2149127993.jpg" alt="Self-employed">
+                </div>
+                <div class="package-detail-content">
+                    <div class="package-header">
+                        <h3>Self-employed</h3>
+                        <div class="package-price">£15/mo</div>
+                    </div>
+                    <p class="package-description">Comprehensive accountancy services for sole traders</p>
+                    <div class="package-features">
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Perfect for self-employed</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Prepare and file Self-Assessment Return SA100</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn-primary">Get Started</a>
+                </div>
+            </div>
+
+            <!-- Start-ups/Basic -->
+            <div class="package-detail-card">
+                <div class="package-detail-image">
+                    <img src="https://img.freepik.com/free-photo/startup-business-team-meeting_23-2149345443.jpg" alt="Start-ups">
+                </div>
+                <div class="package-detail-content">
+                    <div class="package-header">
+                        <h3>Start-ups / Basic</h3>
+                        <div class="package-price">£75/mo</div>
+                    </div>
+                    <p class="package-description">Perfect for businesses with 2 directors seeking comprehensive support. Enjoy the full backing of a dedicated client manager and accountant.</p>
+                    <div class="package-features">
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Ideal for small business or start-ups</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Year-end accounts and corporation tax return</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Perfect for up to £75k earners</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Payroll – up to 2 people</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Pension submissions</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>CIS Return – up to 2 subcontractors</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>One Accountant Letter per year</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Unlimited tax advice</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Up to 300 transactions in bank</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn-primary">Get Started</a>
+                </div>
+            </div>
+
+            <!-- Growth Package -->
+            <div class="package-detail-card">
+                <div class="package-detail-image">
+                    <img src="https://img.freepik.com/free-photo/growth-success-concept_53876-15268.jpg" alt="Growth Package">
+                </div>
+                <div class="package-detail-content">
+                    <div class="package-header">
+                        <h3>Growth Package</h3>
+                        <div class="package-price">£125/mo</div>
+                    </div>
+                    <p class="package-description">Designed for established businesses seeking enhanced support and tailored accounting services. Includes payroll management for up to 5 people.</p>
+                    <div class="package-features">
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Everything in Limited Company Pro</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Self-Assessment included</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Tax optimisation review</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Perfect for above £100k earners</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Payroll – up to 5 people</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Pension submissions</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>CIS Return – up to 5 subcontractors</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>VAT preparation and filing</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Two Accountant Letters per year</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Up to 1000 transactions in bank</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn-primary">Get Started</a>
+                </div>
+            </div>
+
+            <!-- Custom Package -->
+            <div class="package-detail-card">
+                <div class="package-detail-image">
+                    <img src="https://img.freepik.com/free-photo/business-consulting-concept_53876-14865.jpg" alt="Custom Package">
+                </div>
+                <div class="package-detail-content">
+                    <div class="package-header">
+                        <h3>Custom Package</h3>
+                        <div class="package-price">Custom</div>
+                    </div>
+                    <p class="package-description">Our 'All-in-One' package delivers everything a growing business needs to thrive and expand. Connect with one of our specialists today to discuss how our bespoke solutions can be tailored to your unique needs and drive your continued success!</p>
+                    <a href="#contact" class="btn-primary">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose" id="about">
+        <div class="why-choose-container">
+            <div class="section-header">
+                <h2>Why Choose Us</h2>
+                <p>Discover what makes us the trusted partner for your business</p>
+            </div>
+            <div class="reasons-grid">
+                <div class="reason-card">
+                    <div class="reason-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Dedicated Accountant</h3>
+                    <p>You will have a dedicated point of contact who genuinely cares about your business and knows it inside and out, ensuring your accounting needs are met with both expertise and a personal touch.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Accredited Accountant</h3>
+                    <p>Our client managers are fully qualified and accredited by top accounting software providers like Xero, QuickBooks, Sage, and FreeAgent.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Transparency</h3>
+                    <p>We guarantee you will never face an unexpected bill from us. Our competitive monthly fees are fixed and all-inclusive, with no hidden costs.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>ACCA, IFA & AIA Registered</h3>
+                    <p>Our skilled team offers expert business advice, backed by membership in prestigious professional bodies including ACCA, IFA, and AIA.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Forward Thinking</h3>
+                    <p>We equip our clients with the latest technology and tools to automate and streamline their processes, supercharging your cash flow and efficiency.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Unlimited Expert Advice</h3>
+                    <p>Your dedicated accountant is always available to answer any questions. Whether via email, phone, or in person, we're here to provide support.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Switching Section -->
+    <section class="switching-section">
+        <div class="switching-container">
+            <div class="switching-content">
+                <h2>Switching to us is just simple</h2>
+                <span class="offer-badge">£100 Welcome Bonus</span>
+                <p>Thinking about switching from your old accountant? Don't stress—we will handle the transition smoothly for you. We will reach out to your previous accountant and ensure everything is set up seamlessly with us.</p>
+                <p style="font-weight: 800; color: #ffffff; font-size: 1.3rem;">Plus, switch today and enjoy £100 in cash or a gift card as our way of welcoming you!</p>
+                <a href="#contact" class="btn-primary" style="margin-top: 1.5rem;">
+                    <span>Switch Now</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            <div class="switching-image">
+                <img src="https://img.freepik.com/free-photo/professional-businesswoman-working-office_23-2151704285.jpg" alt="Switch to Zephyr Accounting">
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <div class="section-header">
+            <h2>What Our Clients Say</h2>
+            <p>Real experiences from real businesses we've helped</p>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="testimonial-avatar">ZS</div>
+                    <div class="testimonial-author">
+                        <h4>Zachary Stephens</h4>
+                        <div class="testimonial-time">1 year ago</div>
+                    </div>
+                </div>
+                <div class="testimonial-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <div class="testimonial-title">Exceptional Accounting Services - Highly Recommended!</div>
+                <div class="testimonial-text">
+                    I have had the pleasure of working with Zephyr Accounting for both my personal and business tax needs, and I cannot express how satisfied I am with the exceptional service they consistently provide. As an architect, their proactive approach ensures that I can focus on my architectural projects with the confidence that my financial matters are in capable hands.
+                </div>
+                <a href="#" class="read-more">Read more</a>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="testimonial-avatar">EM</div>
+                    <div class="testimonial-author">
+                        <h4>Elizabeth Musonda</h4>
+                        <div class="testimonial-time">2 years ago</div>
+                    </div>
+                </div>
+                <div class="testimonial-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <div class="testimonial-text">
+                    I have been a Client for Zephyr Accounting for years. They are transparent and very efficient in their work and the service they provide. 100% Recommend! :)
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="testimonial-avatar">TM</div>
+                    <div class="testimonial-author">
+                        <h4>Trissy Maharaj</h4>
+                        <div class="testimonial-time">2 years ago</div>
+                    </div>
+                </div>
+                <div class="testimonial-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <div class="testimonial-text">
+                    Professional, courteous and very knowledgeable service from a wonderful team. They are always happy to be of assistance and accessible. Thank you!
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="testimonial-avatar">CS</div>
+                    <div class="testimonial-author">
+                        <h4>Chris Stott</h4>
+                        <div class="testimonial-time">2 years ago</div>
+                    </div>
+                </div>
+                <div class="testimonial-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <div class="testimonial-text">
+                    I've worked with Zephyr accounting for years and they've been great, everytime I've called upon them and been very patient with me when required too.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-about">
+                <h3>Zephyr Accounting Ltd.</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 1st Floor, 96 Farringdon Road, London. EC1R 3EA</p>
+                <p><i class="fas fa-building"></i> Company registered no. 12030253</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Business Hours</h4>
+                <p>Mon – Fri: 9:00 am – 5:00 pm</p>
+                <p>Sat – Sun: Closed</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#about">About Us</a>
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Privacy & Cookie Notice</a>
+            </div>
+            <div class="footer-section">
+                <h4>Get in Touch</h4>
+                <p><i class="fas fa-phone"></i> +44 (0)203 488 4384</p>
+                <p><i class="fas fa-envelope"></i> info@zaccounting.co.uk</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright ©2025 - All Rights Reserved.</p>
+            <p style="margin-top: 1rem; color: rgba(212, 175, 55, 0.8); font-weight: 600;">Crafted by Mahedi</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
